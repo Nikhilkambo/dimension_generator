@@ -245,6 +245,94 @@ python generate_report.py
     └──────────────┘
 ```
 
+## 📸 Input/Output Comparison
+
+Here are examples showing the transformation from original product images to dimension-annotated versions:
+
+### Example 1: Sofa
+
+**Input (Original):**
+```
+assets/sofa.png
+```
+- Original product image with no annotations
+- Clean product photography
+
+**Output (With Dimensions):**
+```
+output/sofa_dims.png
+```
+- Same product image (completely unchanged)
+- Dimension arrows added:
+  - Height arrow on the left: `34 in`
+  - Width arrow at the bottom: `75 in`
+  - Depth arrow on the left: `33 in`
+- Clean white background
+- Professional infographic styling
+
+**Dimensions:** Width: 75 in, Height: 34 in, Depth: 33 in
+
+---
+
+### Example 2: Chair
+
+**Input (Original):**
+```
+assets/chair.jpg
+```
+- Original chair product image
+- No dimension information
+
+**Output (With Dimensions):**
+```
+output/chair_dims.png
+```
+- Original chair preserved exactly
+- Dimension annotations added:
+  - Height arrow on the left: `33 in`
+  - Width arrow at the bottom: `26 in`
+  - Depth arrow on the left: `27.5 in`
+- Numeric-only labels (no words)
+- Thin black arrows with modern typography
+
+**Dimensions:** Width: 26 in, Height: 33 in, Depth: 27.5 in
+
+---
+
+### Example 3: Table
+
+**Input (Original):**
+```
+assets/table.webp
+```
+- Original table product image
+- Clean product photography
+
+**Output (With Dimensions):**
+```
+output/table_dims.png
+```
+- Table image completely unchanged
+- Professional dimension annotations:
+  - Height arrow on the left: `14 in`
+  - Width arrow at the bottom: `35.5 in`
+  - Depth arrow on the left: `19.5 in`
+- White background with realistic shadows
+- Clean, modern design
+
+**Dimensions:** Width: 35.5 in, Height: 14 in, Depth: 19.5 in
+
+---
+
+### Key Features Demonstrated
+
+✅ **Product Preservation**: Original product images remain completely unchanged  
+✅ **Professional Annotations**: Clean, infographic-style dimension arrows  
+✅ **Numeric Labels**: Only numbers and units, no descriptive words  
+✅ **Consistent Placement**: Height/depth on left, width at bottom  
+✅ **Clean Background**: White background with realistic lighting  
+✅ **No Props**: No person or additional objects added
+
 ## ⚙️ Configuration
 
 ### Main Script Configuration (`main.py`)
