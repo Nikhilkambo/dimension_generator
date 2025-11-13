@@ -1,0 +1,66 @@
+[
+  {
+    "image": "sofa.png",
+    "name": "3-Seater Sofa",
+    "dimensions": {
+      "width": 75,
+      "height": 34,
+      "depth": 33
+    }
+  },
+  {
+    "image": "table2.webp",
+    "name": "Table2",
+    "dimensions": {
+      "width": 35.5,
+      "height": 17.5,
+      "depth": 17.5
+    }
+  },
+  {
+    "image": "sofa1.jpg",
+    "name": "Sofa1",
+    "dimensions": {
+      "width": 37,
+      "height": 36,
+      "depth": 34
+    }
+  },
+  {
+    "image": "sofa2.webp",
+    "name": "Sofa2",
+    "dimensions": {
+      "width": 70,
+      "height": 30,
+      "depth": 32
+    }
+  },
+  {
+    "image": "chair.jpg",
+    "name": "Chair",
+    "dimensions": {
+      "width": 26,
+      "height": 33,
+      "depth": 27.5
+    }
+  },
+  {
+    "image": "table.webp",
+    "name": "Table",
+    "dimensions": {
+      "width":  35.5,
+      "height": 14,
+      "depth": 19.5
+    }
+  },
+  {
+    "image": "computer-table.webp",
+    "name": "Computer Table",
+    "dimensions": {
+      "width": 31,
+      "height": 30,
+      "depth": 16
+    }
+  }
+]
+
